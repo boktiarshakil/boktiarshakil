@@ -140,5 +140,5 @@ Certified Digital Marketing Executive and Graphic Designer with Wadhwani Foundat
 ## Additional Information
 - **Portfolio:** [E-Learning & Earning Ltd Interview](https://www.facebook.com/elaeltd.official/videos/1250340043352093/)
 - **Wadhwani Certification:** [Verified Link](https://web.certificate.wfglobal.org/en/certificate?certificateId=68526c5edbb1c63612d7c000)
-- **Nihongo Pathway:** [nihongo-pathway.web.app](https://nihongo-pathway.web.app/)
+- **Nihongo Pathway:** [npw.bd](https://npw.bd/)
 - References available upon request.
