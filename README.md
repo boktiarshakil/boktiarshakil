@@ -1,144 +1,27 @@
-<table>
-  <tr>
-    <td valign="top" width="65%">
-      <h1>Boktiar Shakil</h1>
-      <h3>Digital Marketing & Graphic Design Specialist</h3>
-      <p>
-        📞 +8801878863684<br>
-        📧 <a href="mailto:boktiarshakil2003@gmail.com">boktiarshakil2003@gmail.com</a><br>
-        💼 <a href="https://www.linkedin.com/in/boktiarshakil">linkedin.com/in/boktiarshakil</a><br>
-        🐙 <a href="https://github.com/boktiarshakil">github.com/boktiarshakil</a><br>
-        🏠 478/2 Sonabibi Road, Sonakanda, Bandar, Narayanganj – 1410
-      </p>
-      <p>
-        <strong>Reference:</strong><br>
-        Sahabuddin Sobuj<br>
-        E-Learning & Earning Ltd.<br>
-        Co-ordinator, Narayanganj Branch
-      </p>
-    </td>
-    <td valign="top" align="right" width="35%">
-      <img src="Shakil.png" alt="Boktiar Shakil Photo" width="160"><br><br>
-      <img src="Badge.png" alt="E-Learning & Earning Ltd. Badge" width="160">
-    </td>
-  </tr>
-</table>
+# Boktiar Shakil
 
----
+**Full-Stack Developer · Founder, Nihongo Pathway & National Pathway**
 
-## Professional Profile
-Certified Digital Marketing Executive and Graphic Designer with Wadhwani Foundation-certified employability skills. Combines technical expertise in SEO, social media marketing, and Adobe Creative Suite with workplace-ready competencies in communication, teamwork, and problem-solving. Certified through 960+ hours of training at **E-Learning & Earning Ltd.** (DYD Project) and **Narayanganj TTC** (ASSET Project). Currently pursuing Bachelor's in English Literature while applying skills through freelancing.
+I build products that help people in Bangladesh learn skills and find work — and I ship them end to end: product, design, backend, deployment, support.
 
-## Education
+## What I'm building
 
-**Bachelor of Arts in English Literature** (2022–Present)
-- *National University (Currently Enrolled)*
+- **[Nihongo Pathway](https://np.npw.bd)** — Japanese-language learning platform (Android app + web) used by language institutes and by Bangladesh's government Technical Training Centres (TTCs) for hybrid Japanese courses.
+- **TTC Platform** ([ttc.npw.bd](https://ttc.npw.bd)) — the system teachers and students across Technical Training Centres use for batches, attendance, results, and facilities.
+- **[National Pathway](https://npw.bd)** — my umbrella for skills and employment products: "Ending Unemployment, One Skill at a Time."
 
-**Higher Secondary Certificate (HSC)** (2019–2021)
-- *Haji Ibrahim Alamchan Model School & College | GPA: 4.50*
+## Stack
 
-**Secondary School Certificate (SSC)** (2017–2019)
-- *Sonakanda High School | GPA: 4.06*
+JavaScript / TypeScript · React · Supabase (Postgres) · Cloudflare (Pages, Workers, R2, D1) · Capacitor / Android · AI-assisted development workflows
 
-## Certifications
+## Languages
 
-**Wadhwani Foundation Job Ready Program** (Jun 2025)
-- Certified in 15 workplace competencies through AI-powered platform.
-- Scenario-based training in communication, teamwork, and digital literacy.
-- Earned personalized employability score: 97%.
+Bangla (native) · English · Japanese (above JLPT N4 level) · German (learning)
 
-**Digital Marketing (DYD Project - 600 Hours)** (Apr–Jun 2025)
-- *E-Learning & Earning Ltd. (Narayanganj Branch)*
+## Find me
 
-**Graphic Design (ASSET Project - 360 Hours)** (Feb–Apr 2025)
-- *Narayanganj TTC (Govt. Technical Training Center)*
+- 🌐 [npw.bd](https://npw.bd)
+- 💼 [linkedin.com/in/boktiarshakil](https://www.linkedin.com/in/boktiarshakil/)
+- 📧 boktiarshakil2003@gmail.com
 
-## Workplace Readiness Skills (Wadhwani Certified)
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <ul>
-        <li>Workplace Communication</li>
-        <li>Team Collaboration</li>
-        <li>Professional Ethics</li>
-        <li>Time Management</li>
-        <li>Customer Focus</li>
-        <li>Leadership Basics</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <ul>
-        <li>Critical Thinking</li>
-        <li>Problem Solving</li>
-        <li>Digital Fluency</li>
-        <li>Growth Mindset</li>
-        <li>Adaptability</li>
-        <li>Emotional Intelligence</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-## Technical Skills
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <strong>Digital Marketing:</strong>
-      <ul>
-        <li>SEO (On/Off-Page)</li>
-        <li>Social Media Marketing</li>
-        <li>Google Analytics</li>
-        <li>WordPress Development</li>
-        <li>Email Marketing</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <strong>Graphic Design:</strong>
-      <ul>
-        <li>Adobe Photoshop</li>
-        <li>Adobe Illustrator</li>
-        <li>Brand Identity Design</li>
-        <li>Print Media Design</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <strong>Tools:</strong>
-      <ul>
-        <li>Canva</li>
-        <li>Google Workspace</li>
-        <li>Microsoft Office</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <strong>Languages:</strong>
-      <ul>
-        <li>English (Fluent)</li>
-        <li>Bengali (Native)</li>
-        <li>Japanese (Conversational)</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-## Experience & Projects
-
-**Freelance Digital Marketer & Graphic Designer** (*Present*)
-- Fostered clear client communication from initial consultation to final project delivery, ensuring alignment with project goals and client satisfaction.
-- Managed SEO campaigns increasing organic traffic by 30%.
-- Created over 15+ custom vector illustrations for client branding materials and social media content using Adobe Illustrator.
-
-**Social Media Management Project** (*2025*)
-- Enhanced project efficiency and collaboration in cross-functional teams by implementing Wadhwani teamwork methodologies.
-- Grew Instagram engagement by 25% through targeted content.
-
-**Nihongo Pathway Project** (*2025–Present*)
-- Developed full stack react web app for Bengali-Japanese Language Learner.
-- Covering N5 to N1 JLPT level.
-
-## Additional Information
-- **Portfolio:** [E-Learning & Earning Ltd Interview](https://www.facebook.com/elaeltd.official/videos/1250340043352093/)
-- **Wadhwani Certification:** [Verified Link](https://web.certificate.wfglobal.org/en/certificate?certificateId=68526c5edbb1c63612d7c000)
-- **Nihongo Pathway:** [npw.bd](https://npw.bd/)
-- References available upon request.
+Open to remote developer roles and collaborations where I can build real products that reach real users.
